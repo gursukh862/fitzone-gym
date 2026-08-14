@@ -36,10 +36,6 @@ Instructions:
 2. Open index.html in a modern web browser.
 3. Use the navigation to view the other pages.
 
-Hosting:
-The project uses relative paths and can be uploaded directly to GitHub Pages
-or Netlify. No server, database or build step is required.
-
 Important Note:
 FitZone Gym & Fitness Centre is fictional. This website is an educational
 prototype. The form does not send or store any information on a server.
